@@ -1,9 +1,9 @@
 class Transcribe < Formula
   desc "Transcribe audio files in real time and print to standard output"
   homepage "https://github.com/kantacky/transcribe"
-  url "https://github.com/kantacky/transcribe/releases/download/0.2.1/transcribe-0.2.1-macos-arm64.tar.gz"
-  version "0.2.1"
-  sha256 "dc39e0df142085f77da5e5cbc22a475d508640d29d511b273f10f6a9edcb73ca"
+  url "https://github.com/kantacky/transcribe/releases/download/0.2.2/transcribe-0.2.2-macos-arm64.tar.gz"
+  version "0.2.2"
+  sha256 "34f400b680da407d9171ee5444a6fefdb4c649be6c1f8ad55a6ad7137104d2bf"
   license :cannot_represent
 
   depends_on arch: :arm64
@@ -15,5 +15,6 @@ class Transcribe < Formula
 
   test do
     assert_match "transcribe", shell_output("#{bin}/transcribe --help")
+    assert_equal version.to_s, shell_output("#{bin}/transcribe --version").strip
   end
 end
