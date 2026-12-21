@@ -1,9 +1,9 @@
 class Transcribe < Formula
   desc "Transcribe audio files in real time and print to standard output"
   homepage "https://github.com/kantacky/transcribe"
-  url "https://github.com/kantacky/transcribe/releases/download/0.3.0/transcribe-0.3.0-macos-arm64.tar.gz"
-  version "0.3.0"
-  sha256 "c1d9d014d0222ad47eb6ca49d22ba189f4ad5b78940183c71bb6c44c0e11bfa1"
+  url "https://github.com/kantacky/transcribe/releases/download/0.4.0/transcribe-0.4.0-macos-arm64.tar.gz"
+  version "0.4.0"
+  sha256 "eed33afe4f5f82dc30254db5735aa8460326bfd5193ccfc84b3a6f7548dd73b4"
   license :cannot_represent
 
   depends_on arch: :arm64
